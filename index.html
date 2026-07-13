@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bon Voyage — Conversational French lessons for expats in Belgium</title>
+  <meta name="description" content="Friendly, conversation-first French lessons for English-speaking adults in Belgium. 100% online with Luca. Book a free 15-minute call.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">Bon Voyage</a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#pdf">Your PDF</a>
+        <a href="#method">Method</a>
+        <a href="#about">About</a>
+        <a href="#play">Your level</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#book" class="btn btn--primary nav__cta">Book a free call with me</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow">🇧🇪 For English-speaking expats in Belgium</p>
+          <h1>Stop <em>studying</em> French.<br>Start <span class="underline-accent">speaking</span> it.</h1>
+          <p class="hero__sub">
+            We don't rush here. I like to take the time to know you and to help you with
+            your personal goals.
+          </p>
+          <div class="hero__ctas">
+            <a href="#book" class="btn btn--primary btn--lg">📞 Book your free 15-min call</a>
+          </div>
+          <ul class="hero__trust">
+            <li>★ 4.9/5 from 120+ students</li>
+            <li>100% online</li>
+            <li>CEFR A1 → C1</li>
+            <li>First call is free — no strings</li>
+          </ul>
+        </div>
+
+        <!-- Animated conversation card: a spoken French exchange, transcribed live -->
+        <div class="hero__chat reveal" aria-label="Example of a spoken French conversation">
+          <div class="chat-card">
+            <div class="chat-card__header">
+              <span class="chat-dot"></span> 🎙️ Live from a lesson · speaking
+              <button class="chat-card__toggle" id="chatTranslate" aria-pressed="false">See translation</button>
+            </div>
+            <div class="chat-card__body" id="chatBody">
+              <!-- voice bubbles injected by JS -->
+            </div>
+          </div>
+          <p class="hero__chat-caption">↑ Real conversations, out loud — from your very first lesson.</p>
+        </div>
+      </div>
+
+      <!-- Discrete scroll cue to the intro video -->
+      <a href="#video" class="hero__scroll" aria-label="Scroll to the intro video">
+        <span>meet me</span>
+        <span class="hero__scroll-arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- ===================== MOT DU JOUR ===================== -->
+    <section class="motdujour" aria-label="French expression of the day">
+      <div class="container motdujour__inner">
+        <span class="motdujour__label">Le mot du jour</span>
+        <div class="motdujour__content">
+          <div class="motdujour__word">
+            <strong id="motWord">coup de cœur</strong>
+            <span class="motdujour__phon" id="motPhon">/ku d(ə) kœʁ/</span>
+          </div>
+          <p class="motdujour__meaning" id="motMeaning">"an instant favourite" — <em>Ce café, c'est mon coup de cœur.</em></p>
+        </div>
+        <button class="btn btn--small" id="motShuffle" aria-label="Show another expression">↻ Another one</button>
+      </div>
+    </section>
+
+    <!-- ===================== VIDEO ===================== -->
+    <section class="video section" id="video">
+      <div class="container narrow">
+        <p class="eyebrow center reveal">Nice to meet you</p>
+        <h2 class="center reveal">Hi, I'm Luca — here's how this works</h2>
+        <p class="section__sub center reveal">
+          Ninety seconds on who I am, how I teach, and why my students end up <em>enjoying</em> speaking French.
+        </p>
+
+        <!--
+          VIDEO PLACEHOLDER — replace this whole <div class="video__frame"> with your embed, e.g.:
+          <div class="video__frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Meet Luca, your French teacher"
+                    allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        -->
+        <div class="video__frame reveal" id="videoPlaceholder" role="button" tabindex="0" aria-label="Play introduction video (placeholder)">
+          <div class="video__poster">
+            <span class="video__play">▶</span>
+            <span class="video__hint">Luca's intro video goes here<br><small>(YouTube / Vimeo embed — see comment in the HTML)</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY ME ===================== -->
+    <section class="section section--cream" id="about">
+      <div class="container">
+        <p class="eyebrow center reveal">Why me</p>
+        <h2 class="center reveal">Not another grammar class</h2>
+        <p class="section__sub center reveal">What you actually get when we work together.</p>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <span class="card__icon">💬</span>
+            <h3>Conversation from minute one</h3>
+            <p>80% of lesson time is <strong>you</strong> speaking. Grammar shows up only when the conversation needs it.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon">👩‍🏫</span>
+            <h3>A real teacher, not an app</h3>
+            <p>Real-time correction, genuine encouragement, and a conversation partner who actually listens — everything the apps can't give you.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon">🎯</span>
+            <h3>Tailored to your life</h3>
+            <p>Lessons built around your job, your goals, your world. Doctor's appointment on Tuesday? Let's rehearse it.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon">💻</span>
+            <h3>Made for busy adults</h3>
+            <p>Early mornings, lunch breaks, evenings — 100% online, from wherever you are. Easy rescheduling.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon">📈</span>
+            <h3>Progress you can see</h3>
+            <p>A clear CEFR roadmap, honest feedback, and a personal PDF after every lesson instead of busywork homework.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon">😌</span>
+            <h3>Zero-judgement zone</h3>
+            <p>Mistakes aren't failures here — they're the raw material of every lesson. Anxiety not required.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PDF VALUE ===================== -->
+    <section class="section pdf" id="pdf">
+      <div class="container pdf__grid">
+        <div class="pdf__text reveal">
+          <p class="eyebrow">Relax — I've got the notes</p>
+          <h2>You talk. I take the notes.</h2>
+          <p class="pdf__lead">
+            Get a PDF after each lesson based on exactly what we've worked on — vocabulary, grammar
+            and exercises — so you can just relax and enjoy the lesson. No frantic scribbling,
+            no <em>"wait, how do you spell that?"</em>. Everything lands neatly in your inbox afterwards.
+          </p>
+          <ul class="pdf__list">
+            <li><span>📚</span> The vocabulary we actually used</li>
+            <li><span>✍️</span> The grammar points that came up naturally</li>
+            <li><span>🎯</span> A few exercises to lock it all in</li>
+          </ul>
+          <a href="#book" class="btn btn--primary">📞 Try it — book a free call with me</a>
+        </div>
+
+        <div class="pdf__visual reveal" aria-hidden="true">
+          <div class="pdf-mock">
+            <div class="pdf-mock__tab">📄 Your lesson · today.pdf</div>
+            <div class="pdf-mock__body">
+              <p class="pdf-mock__h">Vocabulaire</p>
+              <span class="pdf-line w80"></span>
+              <span class="pdf-line w60"></span>
+              <span class="pdf-line w70"></span>
+              <p class="pdf-mock__h">Grammaire</p>
+              <span class="pdf-line w90"></span>
+              <span class="pdf-line w50"></span>
+              <p class="pdf-mock__h">Exercices</p>
+              <span class="pdf-line w75"></span>
+              <span class="pdf-line w40"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== METHOD ===================== -->
+    <section class="section section--cream" id="method">
+      <div class="container">
+        <p class="eyebrow center reveal">La méthode</p>
+        <h2 class="center reveal">Two ways to learn — I meet you where you are</h2>
+        <p class="section__sub center reveal">
+          No two lessons are ever the same. Everything bends to your level, your needs and your goals.
+          Depending on where you're starting, we'll follow one of these two paths.
+        </p>
+
+        <div class="methods">
+          <!-- Beginner: guided -->
+          <article class="method-track reveal">
+            <div class="method-track__head">
+              <span class="method-track__tag">For beginners</span>
+              <h3>The Guided Path</h3>
+              <p>Lots of support, everyday topics, and we slow right down wherever you need it.</p>
+            </div>
+            <ol class="method-steps">
+              <li>
+                <span class="method-steps__num">1</span>
+                <div><h4>We pick a simple topic</h4><p>Something everyday — your morning, your weekend, ordering a coffee.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">2</span>
+                <div><h4>You give it a go</h4><p>You try in French; I feed you the words and structures the moment you need them.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">3</span>
+                <div><h4>We slow down on the gaps</h4><p>We pause on what you couldn't say yet and turn it into your building blocks.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">4</span>
+                <div><h4>You get your PDF 📄</h4><p>I write it all down — vocab, grammar and exercises land in your inbox after class.</p></div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Advanced: organic -->
+          <article class="method-track reveal">
+            <div class="method-track__head">
+              <span class="method-track__tag">For intermediate &amp; advanced</span>
+              <h3>The Organic Flow</h3>
+              <p>Natural conversation that goes wherever it wants — I do the teaching along the way.</p>
+            </div>
+            <ol class="method-steps">
+              <li>
+                <span class="method-steps__num">1</span>
+                <div><h4>We just talk</h4><p>Work, news, life, ideas — whatever's on your mind that day.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">2</span>
+                <div><h4>We follow the flow</h4><p>The conversation goes wherever it wants; we follow the thread naturally.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">3</span>
+                <div><h4>Corrected on the fly</h4><p>I fix and enrich your French in real time, without ever breaking your flow.</p></div>
+              </li>
+              <li>
+                <span class="method-steps__num">4</span>
+                <div><h4>You get your PDF 📄</h4><p>I capture everything — vocab, grammar and exercises land in your inbox after class.</p></div>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LEVEL QUIZ ===================== -->
+    <section class="section section--ink" id="play">
+      <div class="container">
+        <p class="eyebrow center reveal">À vous de jouer&nbsp;!</p>
+        <h2 class="center reveal">What's your French level?</h2>
+        <p class="section__sub center reveal">Five quick questions, thirty seconds, honest answer — then we'll pre-fill your booking form.</p>
+
+        <div class="quiz reveal" id="quiz">
+          <div class="quiz__head">
+            <h3>🧭 Let's find out</h3>
+            <p>Answer as honestly as you can — there are no wrong answers here.</p>
+          </div>
+          <div class="quiz__body" id="quizBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LESSONS / PRICING ===================== -->
+    <section class="section" id="lessons">
+      <div class="container">
+        <p class="eyebrow center reveal">Les formules</p>
+        <h2 class="center reveal">Lessons &amp; pricing</h2>
+        <p class="section__sub center reveal">Every journey starts with a free chat. Then pick your rhythm.</p>
+
+        <div class="pricing">
+          <article class="price-card reveal">
+            <h3>Le premier café</h3>
+            <p class="price-card__price">Free <span>/ 15 min</span></p>
+            <ul>
+              <li>Video call, zero pressure</li>
+              <li>We assess your level together</li>
+              <li>You leave with a personal plan</li>
+              <li>No obligation whatsoever</li>
+            </ul>
+            <a href="#book" class="btn btn--ghost btn--block">Book my free call</a>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <span class="price-card__badge">Most popular</span>
+            <h3>Cours particuliers</h3>
+            <p class="price-card__price">€45 <span>/ 55-min lesson</span></p>
+            <ul>
+              <li>1-on-1, fully personalised</li>
+              <li>100% online, from anywhere</li>
+              <li>Packs of 5 or 10 with a discount</li>
+              <li>Your personal PDF after every lesson</li>
+              <li>Flexible scheduling &amp; easy rebooking</li>
+            </ul>
+            <a href="#book" class="btn btn--primary btn--block">Start with the free call</a>
+          </article>
+
+          <article class="price-card reveal">
+            <h3>Table de conversation</h3>
+            <p class="price-card__price">€18 <span>/ session</span></p>
+            <ul>
+              <li>Small online group (3–5 expats)</li>
+              <li>Weekly, 60 minutes, same level</li>
+              <li>Themed real-life conversations</li>
+              <li>The most sociable way to practise</li>
+            </ul>
+            <a href="#book" class="btn btn--ghost btn--block">Ask about groups</a>
+          </article>
+        </div>
+        <p class="pricing__note reveal">🏢 Company in Belgium? I also coach teams online — <a href="#book">get in touch</a> for corporate packages.<br><small>(Prices above are placeholders — adjust to your rates.)</small></p>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section section--cream" id="reviews">
+      <div class="container">
+        <h2 class="center reveal">Students who found their voice</h2>
+        <p class="section__sub center reveal">Real students, real breakthroughs.</p>
+
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>"After two years of apps, I could read French but not say a sentence. Six months of these lessons and I ran my first meeting in French."</blockquote>
+            <figcaption><strong>Sarah</strong> — Marketing manager from London, now in Belgium</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>"The commune, the landlord, the crèche — I handled all of it in French this year. My past self would not believe it."</blockquote>
+            <figcaption><strong>Daniel</strong> — Software engineer from Dublin</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>"It never feels like a class. It feels like coffee with a friend who happens to fix your French in real time."</blockquote>
+            <figcaption><strong>Priya</strong> — EU policy officer</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BOOKING ===================== -->
+    <section class="section section--book" id="book">
+      <div class="container">
+        <p class="eyebrow center reveal">Shall we chat?</p>
+        <h2 class="center reveal">Book your free 15-minute call</h2>
+        <p class="section__sub center reveal">
+          No test, no sales pitch. Just a friendly chat (in English!) about where you are and where you want to go.
+        </p>
+
+        <div class="book-grid">
+          <!--
+            CALENDAR PLACEHOLDER — the easiest setup is Calendly (free plan works):
+            1. Create a 15-min event type in Calendly.
+            2. Replace this <div class="book-calendar"> with:
+               <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR-HANDLE/free-15-min-call" style="min-width:320px;height:640px;"></div>
+               <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+          -->
+          <div class="book-calendar reveal">
+            <div class="book-calendar__inner">
+              <span class="book-calendar__icon">🗓️</span>
+              <h3>Live calendar goes here</h3>
+              <p>Embed Calendly, Cal.com or SimplyBook so students pick a slot in two clicks — instructions are in the HTML comment just above this block.</p>
+            </div>
+          </div>
+
+          <form class="book-form reveal" id="bookForm" novalidate>
+            <h3>Prefer to write first?</h3>
+            <div class="field">
+              <label for="fName">Your name</label>
+              <input type="text" id="fName" name="name" required autocomplete="name" placeholder="Jane Smith">
+            </div>
+            <div class="field">
+              <label for="fEmail">Email</label>
+              <input type="email" id="fEmail" name="email" required autocomplete="email" placeholder="jane@email.com">
+            </div>
+            <div class="field">
+              <label for="fLevel">Your French right now</label>
+              <select id="fLevel" name="level">
+                <option>Complete beginner — "bonjour" and that's it</option>
+                <option>Survival mode — I can order, slowly</option>
+                <option>Intermediate — I manage, with effort</option>
+                <option>Advanced — I want polish &amp; confidence</option>
+                <option>No idea — that's why I'm here!</option>
+              </select>
+              <p class="book-form__prefill" id="levelPrefill" hidden>✨ Pre-filled from your quiz result — change it if you like.</p>
+            </div>
+            <div class="field">
+              <label for="fGoal">What would you love to do in French?</label>
+              <textarea id="fGoal" name="goal" rows="3" placeholder="e.g. Small talk with colleagues, handle the commune, feel at home here…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block btn--lg">Send &amp; get a reply within 24h</button>
+            <p class="book-form__note">This demo form doesn't send yet — hook it to Formspree, Netlify Forms or your inbox. See README.</p>
+            <p class="book-form__success" id="formSuccess" hidden>✅ Merci ! Your message is on its way — expect a reply within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <p class="eyebrow center reveal">Des questions&nbsp;?</p>
+        <h2 class="center reveal">FAQ</h2>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>I'm a complete beginner. Is conversation-first really for me?</summary>
+            <p>Absolutely — beginners are my favourite. We start with tiny, real exchanges (greetings, café orders) and build up. You'll say your first full French sentences in lesson one, promise.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do the online lessons work?</summary>
+            <p>Everything happens online over video — simple and effective. We use screen-sharing for examples, I take all the notes, and your PDF lands in your inbox afterwards. All you need is a laptop, a coffee, and a quiet-ish corner.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How fast will I actually progress?</summary>
+            <p>With one lesson a week plus a little review, most students move up one CEFR level in 4–6 months. Twice a week roughly halves that. I'll give you an honest estimate on our first call.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will the French I learn work outside Belgium too?</summary>
+            <p>Yes — I teach standard, neutral French that's understood right across the francophone world. Wherever life takes you next — Paris, Geneva, Montreal — your French goes with you.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you help with "paperwork French"? (commune, landlord, mutuelle…)</summary>
+            <p>Yes — it's one of my specialities. We rehearse real appointments, decode real letters, and draft real emails. Belgian admin becomes a lot less scary in French than in translation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What if I need to cancel a lesson?</summary>
+            <p>Life happens. Reschedule freely up to 24h before the lesson, no questions asked.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FINAL CTA ===================== -->
+    <section class="final-cta">
+      <div class="container center">
+        <h2 class="reveal">Your French life in Belgium starts with one small call.</h2>
+        <p class="reveal">Fifteen minutes. Free. In English. What's the worst that could happen — you learn a new word?</p>
+        <a href="#book" class="btn btn--light btn--lg reveal">📞 Book my free 15-min call</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="nav__logo">Bon Voyage</p>
+        <p class="footer__tag">Conversational French with Luca, 100% online.<br>Made with ❤️ et beaucoup de café.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="mailto:hello@example.com">hello@example.com</a><br>
+        <a href="https://wa.me/32400000000">WhatsApp</a> · <a href="#">Instagram</a> · <a href="#">LinkedIn</a></p>
+      </div>
+      <div>
+        <h4>Practical</h4>
+        <p><a href="#lessons">Prices</a> · <a href="#faq">FAQ</a> · <a href="#book">Free call</a><br>
+        <a href="#">Privacy</a> · <a href="#">Terms</a> · BE 0000.000.000</p>
+      </div>
+    </div>
+    <p class="footer__bottom">© <span id="year"></span> Bon Voyage — All rights reserved. <em>À bientôt&nbsp;!</em></p>
+  </footer>
+
+  <!-- Floating CTA -->
+  <a href="#book" class="float-cta" id="floatCta" hidden>📞 Free 15-min call</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
